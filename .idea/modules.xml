@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/L06/L06.iml" filepath="$PROJECT_DIR$/L06/L06.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L08/L08.iml" filepath="$PROJECT_DIR$/L08/L08.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L10/L10.iml" filepath="$PROJECT_DIR$/L10/L10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L16/L16.iml" filepath="$PROJECT_DIR$/L16/L16.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Systemudvikling.iml" filepath="$PROJECT_DIR$/Systemudvikling.iml" />
+    </modules>
+  </component>
+</project>
